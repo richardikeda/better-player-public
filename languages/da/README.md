@@ -13,7 +13,7 @@ Juster hastighed og lydstyrke på Instagram-videoer, gentag klip, og download ko
 - **Afspilning og lyd**: pause, skift hastigheden, juster lydstyrken, træk tidslinjen, eller hop 5 sekunder tilbage eller frem.
 - **Gentag det, der betyder noget**: Løb en hel video eller markér A og B for at gentage netop det segment.
 - **Flere måder at se på**: Skift til fuld skærm eller hold videoen i et flydende billede-i-billede-vindue, når det er tilgængeligt.
-- **Gør det til dit**: Vælg mellem 10 temaer, fra den kompakte Better Minimal til de større kontroller i Better XG. Indstil, hvornår linjen skjuler sig, og slå tastaturgenveje til, hvis du vil.
+- **Gør det til dit**: Vælg mellem 20 temaer, fra den kompakte Better Minimal til de større kontroller i Better XG. Indstil, hvornår linjen skjuler sig, og slå tastaturgenveje til, hvis du vil.
 - **Valgfri videolagring**: download kompatible videofiler eller optag et kort klip lokalt, når det understøttes. Gem kun indhold, du har tilladelse til at kopiere.
 
 ## Temaer

@@ -13,7 +13,7 @@ Justera hastighet och volym för Instagram-videor, upprepa avsnitt och ladda ned
 - **Uppspelning och ljud**: pausa, ändra hastigheten, justera volymen, dra tidslinjen eller hoppa 5 sekunder bakåt eller framåt.
 - **Spela om det som är viktigt**: loopa en hel video eller markera A och B för att upprepa just det segmentet.
 - **Fler sätt att titta på**: växla till helskärm eller håll videon i ett flytande bild-i-bild-fönster när det är tillgängligt.
-- **Gör det till ditt**: välj mellan 10 teman, från den kompakta Better Minimal till de större kontrollerna i Better XG. Ställ in när fältet gömmer sig och aktivera kortkommandon om du vill.
+- **Gör det till ditt**: välj mellan 20 teman, från den kompakta Better Minimal till de större kontrollerna i Better XG. Ställ in när fältet gömmer sig och aktivera kortkommandon om du vill.
 - **Valfri videospara**: ladda ner kompatibla videofiler eller spela in ett kort klipp lokalt när det stöds. Spara endast innehåll som du har behörighet att kopiera.
 
 ## teman

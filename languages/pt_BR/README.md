@@ -13,7 +13,7 @@ Ajuste a velocidade e o volume dos vídeos do Instagram, repita trechos e baixe 
 - **Reprodução e som**: pause, mude a velocidade, ajuste o volume, arraste a barra de progresso ou pule 5 segundos para frente ou para trás.
 - **Repita só o que interessa**: deixe o vídeo em repetição ou marque A e B para rever um trecho.
 - **Mais formas de assistir**: use a tela cheia ou mantenha o vídeo em uma janela flutuante com o modo picture-in-picture, quando disponível.
-- **Deixe o player com a sua cara**: escolha entre 10 temas, do Better Minimal compacto aos controles maiores do Better XG. Defina quando a barra se esconde e ative atalhos de teclado se preferir.
+- **Deixe o player com a sua cara**: escolha entre 20 temas, do Better Minimal compacto aos controles maiores do Better XG. Defina quando a barra se esconde e ative atalhos de teclado se preferir.
 - **Salvamento opcional**: baixe arquivos de vídeo compatíveis ou grave um trecho curto no navegador, quando houver suporte. Salve apenas conteúdos que você tem permissão para copiar.
 
 ## Temas

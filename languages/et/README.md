@@ -13,7 +13,7 @@ Muuda Instagrami videote kiirust ja helitugevust, korda lõike ning laadi alla �
 - **Taasesitus ja heli**: peatage, muutke kiirust, reguleerige helitugevust, lohistage ajaskaala või hüppage 5 sekundit tagasi või ette.
 - **Taasesitage seda, mis on oluline**: korrake tervet videot või märkige A ja B, et korrata ainult seda lõiku.
 - **Rohkem võimalusi vaatamiseks**: lülitage täisekraanile või hoidke videot ujuvas aknas Pilt-pildis, kui see on saadaval.
-- **Tehke see enda omaks**: valige 10 teema hulgast, alates kompaktsest Better Minimal-st kuni Better XG suuremate juhtnuppudeni. Määrake, millal riba peitub, ja lülitage soovi korral sisse klaviatuuri otseteed.
+- **Tehke see enda omaks**: valige 20 teema hulgast, alates kompaktsest Better Minimal-st kuni Better XG suuremate juhtnuppudeni. Määrake, millal riba peitub, ja lülitage soovi korral sisse klaviatuuri otseteed.
 - **Valikuline video salvestamine**: laadige alla ühilduvad videofailid või salvestage kohapeal lühike klipp, kui seda toetatakse. Salvestage ainult sisu, mille kopeerimiseks on luba.
 
 ## Teemad

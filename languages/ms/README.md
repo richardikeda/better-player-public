@@ -13,7 +13,7 @@ Laraskan kelajuan dan kelantangan video Instagram, ulang bahagian tertentu dan m
 - **Main semula dan bunyi**: jeda, tukar kelajuan, laraskan kelantangan, seret garis masa atau lompat 5 saat ke belakang atau ke hadapan.
 - **Main semula perkara yang penting**: gelungkan keseluruhan video atau tandai A dan B untuk mengulang segmen itu sahaja.
 - **Lebih banyak cara untuk menonton**: beralih kepada skrin penuh atau simpan video dalam tetingkap Picture-in-Picture terapung apabila tersedia.
-- **Jadikan ia milik anda**: pilih daripada 10 tema, daripada Better Minimal padat kepada kawalan Better XG yang lebih besar. Tetapkan apabila bar bersembunyi dan hidupkan pintasan papan kekunci jika anda suka.
+- **Jadikan ia milik anda**: pilih daripada 20 tema, daripada Better Minimal padat kepada kawalan Better XG yang lebih besar. Tetapkan apabila bar bersembunyi dan hidupkan pintasan papan kekunci jika anda suka.
 - **Penjimatan video pilihan**: muat turun fail video yang serasi atau rakam klip pendek secara setempat apabila disokong. Simpan hanya kandungan yang anda mempunyai kebenaran untuk menyalin.
 
 ## Tema

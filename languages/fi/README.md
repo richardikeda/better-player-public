@@ -13,7 +13,7 @@ Säädä Instagram-videoiden nopeutta ja äänenvoimakkuutta, toista osuuksia uu
 - **Toisto ja ääni**: keskeytä, muuta nopeutta, säädä äänenvoimakkuutta, vedä aikajanaa tai hyppää 5 sekuntia taaksepäin tai eteenpäin.
 - **Toista tärkeät asiat**: toista koko video tai merkitse A ja B toistaaksesi vain kyseisen jakson.
 - **Lisää katselutapoja**: vaihda koko näyttöön tai pidä video kelluvassa kuva kuvassa -ikkunassa, kun se on saatavilla.
-- **Tee siitä omasi**: valitse 10 teemasta, pienestä Better Minimal:stä suurempiin Better XG-säätimiin. Aseta, milloin palkki piiloutuu, ja ota pikanäppäimet käyttöön, jos haluat.
+- **Tee siitä omasi**: valitse 20 teemasta, pienestä Better Minimal:stä suurempiin Better XG-säätimiin. Aseta, milloin palkki piiloutuu, ja ota pikanäppäimet käyttöön, jos haluat.
 - **Valinnainen videon tallennus**: lataa yhteensopivia videotiedostoja tai tallenna lyhyt leike paikallisesti, jos tuettu. Tallenna vain sisältö, jonka kopioimiseen sinulla on lupa.
 
 ## Teemat

@@ -13,7 +13,7 @@
 - **Phát lại và âm thanh**: tạm dừng, thay đổi tốc độ, điều chỉnh âm lượng, kéo dòng thời gian hoặc nhảy lùi hoặc tiến 5 giây.
 - **Phát lại nội dung quan trọng**: lặp lại toàn bộ video hoặc đánh dấu A và B để chỉ lặp lại phân đoạn đó.
 - **Nhiều cách xem hơn**: chuyển sang chế độ toàn màn hình hoặc giữ video ở cửa sổ Ảnh trong ảnh nổi khi có sẵn.
-- **Biến nó thành của riêng bạn**: chọn từ 10 chủ đề, từ Better Minimal nhỏ gọn đến các điều khiển lớn hơn của Better XG. Đặt thời điểm ẩn thanh và bật phím tắt nếu muốn.
+- **Biến nó thành của riêng bạn**: chọn từ 20 chủ đề, từ Better Minimal nhỏ gọn đến các điều khiển lớn hơn của Better XG. Đặt thời điểm ẩn thanh và bật phím tắt nếu muốn.
 - **Lưu video tùy chọn**: tải xuống các tệp video tương thích hoặc quay một đoạn clip ngắn cục bộ khi được hỗ trợ. Chỉ lưu nội dung bạn có quyền sao chép.
 
 ## Chủ đề

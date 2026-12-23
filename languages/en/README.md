@@ -11,7 +11,7 @@ Adjust playback speed and volume on Instagram, loop a section and download compa
 ## Features
 
 - **Playback**. Adjust speed, volume, playback position, and A–B looping. Use full screen or picture-in-picture where available.
-- **Customization**. Choose from 10 themes and set how long the controls stay visible.
+- **Customization**. Choose from 20 themes and set how long the controls stay visible.
 - **Optional saving**. Download compatible videos or record clips locally where the browser allows it.
 
 ## Themes

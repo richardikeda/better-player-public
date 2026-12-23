@@ -13,7 +13,7 @@ Ajusta la velocidad y el volumen de los vídeos de Instagram, repite fragmentos 
 - **Reproducción y sonido**: pausa, cambia la velocidad, ajusta el volumen, arrastra la línea de tiempo o salta 5 segundos hacia atrás o hacia adelante.
 - **Reproduzca lo que importa**: reproduzca un vídeo completo o marque A y B para repetir solo ese segmento.
 - **Más formas de mirar**: cambie a pantalla completa o mantenga el video en una ventana flotante de imagen en imagen cuando esté disponible.
-- **Hazlo tuyo**: elige entre 10 temas, desde el compacto Better Minimal hasta los controles más grandes del Better XG. Establece cuándo se oculta la barra y activa los atajos de teclado si lo deseas.
+- **Hazlo tuyo**: elige entre 20 temas, desde el compacto Better Minimal hasta los controles más grandes del Better XG. Establece cuándo se oculta la barra y activa los atajos de teclado si lo deseas.
 - **Guardado de video opcional**: descargue archivos de video compatibles o grabe un clip corto localmente cuando sea compatible. Guarde sólo el contenido que tenga permiso para copiar.
 
 ## Temas

@@ -13,7 +13,7 @@ Reglează viteza și volumul videoclipurilor de pe Instagram, repetă fragmente 
 - **Redare și sunet**: întrerupeți, modificați viteza, reglați volumul, trageți cronologia sau săriți cu 5 secunde înapoi sau înainte.
 - **Redați din nou ceea ce contează**: buclați un videoclip întreg sau marcați A și B pentru a repeta doar acel segment.
 - **Mai multe moduri de vizionare**: comutați la ecran complet sau păstrați videoclipul într-o fereastră flotantă Picture-in-Picture, atunci când este disponibilă.
-- **Fă-l al tău**: alege dintre 10 teme, de la compactul Better Minimal la comenzile mai mari ale Better XG. Setați când bara se ascunde și activați comenzile rapide de la tastatură, dacă doriți.
+- **Fă-l al tău**: alege dintre 20 de teme, de la compactul Better Minimal la comenzile mai mari ale Better XG. Setați când bara se ascunde și activați comenzile rapide de la tastatură, dacă doriți.
 - **Salvare video opțională**: descărcați fișiere video compatibile sau înregistrați un scurt clip local când este acceptat. Salvați numai conținutul pe care aveți permisiunea de a copia.
 
 ## Teme

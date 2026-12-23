@@ -13,7 +13,7 @@ Pielāgojiet Instagram videoklipu ātrumu un skaļumu, atkārtojiet fragmentus u
 - **Atskaņošana un skaņa**: pauzējiet, mainiet ātrumu, regulējiet skaļumu, velciet laika skalu vai pārejiet 5 sekundes atpakaļ vai uz priekšu.
 - **Atskaņojiet to, kas ir svarīgi**: atkārtojiet visu videoklipu vai atzīmējiet A un B, lai atkārtotu tikai šo segmentu.
 - **Citi skatīšanās veidi**: pārslēdzieties uz pilnekrāna režīmu vai saglabājiet videoklipu peldošā logā Attēls attēlā, ja tas ir pieejams.
-- **Padariet to par savu**: izvēlieties kādu no 10 motīviem, sākot no kompaktā Better Minimal līdz lielākajām Better XG vadības ierīcēm. Iestatiet, kad josla tiek paslēpta, un, ja vēlaties, ieslēdziet īsinājumtaustiņus.
+- **Padariet to par savu**: izvēlieties kādu no 20 motīviem, sākot no kompaktā Better Minimal līdz lielākajām Better XG vadības ierīcēm. Iestatiet, kad josla tiek paslēpta, un, ja vēlaties, ieslēdziet īsinājumtaustiņus.
 - **Izvēles video saglabāšana**: lejupielādējiet saderīgus video failus vai ierakstiet lokāli īsu klipu, ja tas tiek atbalstīts. Saglabājiet tikai to saturu, kuram ir atļauja kopēt.
 
 ## Tēmas

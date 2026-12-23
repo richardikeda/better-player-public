@@ -13,7 +13,7 @@ Prilagodite brzinu i glasnoću Instagram videozapisa, ponavljajte isječke i pre
 - **Reprodukcija i zvuk**: pauzirajte, promijenite brzinu, prilagodite glasnoću, povucite vremensku traku ili skočite 5 sekundi unatrag ili unaprijed.
 - **Ponovno reproducirajte ono što je važno**: ponovite cijeli video ili označite A i B da ponovite samo taj segment.
 - **Više načina za gledanje**: prebacite se na cijeli zaslon ili zadržite video u plutajućem prozoru Slika u slici kada je dostupan.
-- **Učinite ga svojim**: birajte između 10 tema, od kompaktnog Better Minimal do većih kontrola Better XG. Postavite kada se traka skriva i uključite tipkovničke prečace ako želite.
+- **Učinite ga svojim**: birajte između 20 tema, od kompaktnog Better Minimal do većih kontrola Better XG. Postavite kada se traka skriva i uključite tipkovničke prečace ako želite.
 - **Izborno spremanje videa**: preuzmite kompatibilne videodatoteke ili snimite kratki isječak lokalno ako je podržano. Spremajte samo sadržaj za čije kopiranje imate dopuštenje.
 
 ## Teme

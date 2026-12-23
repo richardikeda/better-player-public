@@ -13,7 +13,7 @@ Atur kecepatan dan volume video Instagram, ulangi bagian tertentu, dan unduh vid
 - **Pemutaran dan suara**: jeda, ubah kecepatan, sesuaikan volume, seret garis waktu, atau lompat mundur atau maju 5 detik.
 - **Putar ulang hal yang penting**: putar seluruh video atau tandai A dan B untuk mengulangi segmen tersebut saja.
 - **Cara lain untuk menonton**: beralih ke layar penuh atau simpan video dalam jendela Gambar-dalam-Gambar yang mengambang jika tersedia.
-- **Jadikan milik Anda**: pilih dari 10 tema, mulai dari Better Minimal yang ringkas hingga kontrol Better XG yang lebih besar. Atur kapan bilah tersembunyi dan aktifkan pintasan keyboard jika Anda mau.
+- **Jadikan milik Anda**: pilih dari 20 tema, mulai dari Better Minimal yang ringkas hingga kontrol Better XG yang lebih besar. Atur kapan bilah tersembunyi dan aktifkan pintasan keyboard jika Anda mau.
 - **Penyimpanan video opsional**: unduh file video yang kompatibel atau rekam klip pendek secara lokal bila didukung. Simpan hanya konten yang Anda punya izin untuk menyalinnya.
 
 ## Tema

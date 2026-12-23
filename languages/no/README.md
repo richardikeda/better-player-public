@@ -13,7 +13,7 @@ Juster hastigheten og volumet på Instagram-videoer, gjenta klipp og last ned ko
 - **Avspilling og lyd**: pause, endre hastigheten, juster volumet, dra tidslinjen, eller hopp 5 sekunder bakover eller fremover.
 - **Spill av det som betyr noe**: sløyfe en hel video eller merk A og B for å gjenta akkurat det segmentet.
 - **Flere måter å se på**: bytt til fullskjerm eller hold videoen i et flytende bilde-i-bilde-vindu når det er tilgjengelig.
-- **Gjør det til ditt**: velg fra 10 temaer, fra den kompakte Better Minimal til de større kontrollene til Better XG. Still inn når linjen skjuler seg og slå på hurtigtaster hvis du vil.
+- **Gjør det til ditt**: velg fra 20 temaer, fra den kompakte Better Minimal til de større kontrollene til Better XG. Still inn når linjen skjuler seg og slå på hurtigtaster hvis du vil.
 - **Valgfri videolagring**: last ned kompatible videofiler eller ta opp et kort klipp lokalt når det støttes. Lagre kun innhold du har tillatelse til å kopiere.
 
 ## Temaer

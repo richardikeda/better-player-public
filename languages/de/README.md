@@ -13,7 +13,7 @@ Passe Tempo und Lautstärke von Instagram-Videos an, wiederhole Ausschnitte und 
 - **Wiedergabe und Ton**: Pause, Geschwindigkeit ändern, Lautstärke anpassen, Zeitleiste verschieben oder 5 Sekunden vor oder zurück springen.
 - **Spielen Sie das Wesentliche noch einmal ab**: Wiederholen Sie ein ganzes Video oder markieren Sie A und B, um nur diesen Abschnitt zu wiederholen.
 - **Weitere Möglichkeiten zum Ansehen**: Wechseln Sie zum Vollbild oder lassen Sie das Video in einem schwebenden Bild-in-Bild-Fenster, sofern verfügbar.
-- **Machen Sie es zu Ihrem**: Wählen Sie aus 10 Themen, vom kompakten Better Minimal bis zu den größeren Bedienelementen des Better XG. Legen Sie fest, wann die Leiste ausgeblendet wird, und aktivieren Sie bei Bedarf Tastaturkürzel.
+- **Machen Sie es zu Ihrem**: Wählen Sie aus 20 Themen, vom kompakten Better Minimal bis zu den größeren Bedienelementen des Better XG. Legen Sie fest, wann die Leiste ausgeblendet wird, und aktivieren Sie bei Bedarf Tastaturkürzel.
 - **Optionale Videospeicherung**: Laden Sie kompatible Videodateien herunter oder zeichnen Sie einen kurzen Clip lokal auf, sofern dies unterstützt wird. Speichern Sie nur Inhalte, für deren Kopieren Sie berechtigt sind.
 
 ## Themen

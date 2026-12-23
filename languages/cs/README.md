@@ -13,7 +13,7 @@ Upravte rychlost a hlasitost videí na Instagramu, opakujte úseky a stahujte ko
 - **Přehrávání a zvuk**: pozastavení, změna rychlosti, úprava hlasitosti, přetažení časové osy nebo skok o 5 sekund zpět nebo dopředu.
 - **Přehrajte znovu to, na čem záleží**: opakujte celé video nebo označte A a B pro opakování pouze daného segmentu.
 - **Více způsobů sledování**: přepněte na celou obrazovku nebo ponechejte video v plovoucím okně Obraz v obraze, je-li k dispozici.
-- **Přizpůsobte si jej**: vyberte si z 10 motivů, od kompaktního Better Minimal po větší ovládací prvky Better XG. Nastavte, kdy se lišta skryje, a pokud chcete, zapněte klávesové zkratky.
+- **Přizpůsobte si jej**: vyberte si z 20 motivů, od kompaktního Better Minimal po větší ovládací prvky Better XG. Nastavte, kdy se lišta skryje, a pokud chcete, zapněte klávesové zkratky.
 - **Volitelné ukládání videa**: stáhněte si kompatibilní video soubory nebo lokálně nahrajte krátký klip, pokud je podporováno. Ukládejte pouze obsah, ke kterému máte oprávnění kopírovat.
 
 ## Témata

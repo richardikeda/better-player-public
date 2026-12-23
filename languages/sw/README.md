@@ -13,7 +13,7 @@ Rekebisha kasi na sauti ya video za Instagram, rudia sehemu ulizochagua na pakua
 - **Uchezaji na sauti**: sitisha, badilisha kasi, rekebisha sauti, buruta kalenda ya matukio, au ruka sekunde 5 nyuma au mbele.
 - **Cheza tena kilicho muhimu**: fungua video nzima au uweke alama A na B ili kurudia sehemu hiyo pekee.
 - **Njia zaidi za kutazama**: badilisha hadi skrini nzima au weka video kwenye dirisha la Picha-ndani-Picha linaloelea linapopatikana.
-- **Ifanye iwe yako**: chagua kutoka mandhari 10, kutoka kwa kompakt Better Minimal hadi vidhibiti vikubwa vya Better XG. Weka wakati upau unapojificha na uwashe mikato ya kibodi ukipenda.
+- **Ifanye iwe yako**: chagua kutoka mandhari 20, kutoka kwa kompakt Better Minimal hadi vidhibiti vikubwa vya Better XG. Weka wakati upau unapojificha na uwashe mikato ya kibodi ukipenda.
 - **Uhifadhi wa video kwa hiari**: pakua faili za video zinazooana au rekodi klipu fupi ndani ya nchi inapotumika. Hifadhi tu maudhui ambayo una ruhusa ya kunakili.
 
 ## Mandhari

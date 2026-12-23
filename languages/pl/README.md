@@ -13,7 +13,7 @@ Zmieniaj szybkość i głośność filmów na Instagramie, zapętlaj fragmenty i
 - **Odtwarzanie i dźwięk**: wstrzymaj, zmień prędkość, dostosuj głośność, przeciągnij oś czasu lub przeskocz o 5 sekund do tyłu lub do przodu.
 - **Odtwórz to, co ważne**: zapętl cały film lub zaznacz A i B, aby powtórzyć tylko ten fragment.
 - **Więcej sposobów oglądania**: przełącz na pełny ekran lub przechowuj wideo w ruchomym oknie obrazu w obrazie, jeśli jest dostępne.
-- **Spersonalizuj go**: wybierz jeden z 10 motywów, od kompaktowego Better Minimal po większe elementy sterujące Better XG. Ustaw, kiedy pasek ma się ukrywać, i włącz skróty klawiaturowe, jeśli chcesz.
+- **Spersonalizuj go**: wybierz jeden z 20 motywów, od kompaktowego Better Minimal po większe elementy sterujące Better XG. Ustaw, kiedy pasek ma się ukrywać, i włącz skróty klawiaturowe, jeśli chcesz.
 - **Opcjonalne zapisywanie wideo**: pobierz kompatybilne pliki wideo lub nagraj lokalnie krótki klip, jeśli jest obsługiwany. Zapisuj tylko te treści, do których kopiowania masz pozwolenie.
 
 ## Motywy

@@ -13,7 +13,7 @@ Instagram videolarının hızını ve ses düzeyini ayarla, bölümleri tekrarla
 - **Oynatma ve ses**: duraklatın, hızı değiştirin, ses seviyesini ayarlayın, zaman çizelgesini sürükleyin veya 5 saniye geri veya ileri atlayın.
 - **Önemli olanı tekrar oynatın**: videonun tamamını döngüye alın veya yalnızca o bölümü tekrarlamak için A ve B'yi işaretleyin.
 - **İzlemenin daha fazla yolu**: tam ekrana geçin veya mümkün olduğunda videoyu kayan Resim İçinde Resim penceresinde tutun.
-- **Kendinizinkini yaratın**: Kompakt Better Minimal'den Better XG'nin daha büyük kontrollerine kadar 10 tema arasından seçim yapın. İsterseniz çubuğun ne zaman gizleneceğini ayarlayın ve klavye kısayollarını açın.
+- **Kendinizinkini yaratın**: Kompakt Better Minimal'den Better XG'nin daha büyük kontrollerine kadar 20 tema arasından seçim yapın. İsterseniz çubuğun ne zaman gizleneceğini ayarlayın ve klavye kısayollarını açın.
 - **İsteğe bağlı video kaydetme**: uyumlu video dosyalarını indirin veya desteklendiğinde yerel olarak kısa bir klip kaydedin. Yalnızca kopyalama izniniz olan içeriği kaydedin.
 
 ## Temalar

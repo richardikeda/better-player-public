@@ -13,7 +13,7 @@
 - **Lejátszás és hang**: szünet, a sebesség módosítása, a hangerő beállítása, az idővonal elhúzása, vagy ugrás 5 másodperccel előre vagy hátra.
 - **Játssza le újra, ami számít**: ismételje meg a teljes videót, vagy jelölje be az A és B jelet, ha csak azt a szegmenst szeretné megismételni.
 - **További nézési módok**: váltson teljes képernyőre, vagy tartsa a videót lebegő Kép a képben ablakban, ha elérhető.
-- **Legyen a tiéd**: válasszon 10 téma közül, a kompakt Better Minimal-től a Better XG nagyobb kezelőszerveiig. Állítsa be, hogy a sáv mikor legyen elrejtve, és ha szeretné, kapcsolja be a billentyűparancsokat.
+- **Legyen a tiéd**: válasszon 20 téma közül, a kompakt Better Minimal-től a Better XG nagyobb kezelőszerveiig. Állítsa be, hogy a sáv mikor legyen elrejtve, és ha szeretné, kapcsolja be a billentyűparancsokat.
 - **Opcionális videomentés**: kompatibilis videofájlok letöltése vagy rövid klip rögzítése helyileg, ha támogatott. Csak azokat a tartalmakat mentse, amelyek másolására jogosultak.
 
 ## Témák

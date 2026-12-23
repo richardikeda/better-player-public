@@ -13,7 +13,7 @@ Réglez la vitesse et le volume des vidéos Instagram, répétez des extraits et
 - **Lecture et son **: mettez en pause, modifiez la vitesse, réglez le volume, faites glisser la chronologie ou sautez 5 secondes en arrière ou en avant.
 - **Rejouez ce qui compte **: bouclez une vidéo entière ou marquez A et B pour répéter uniquement ce segment.
 - **Plus de façons de regarder **: passez en plein écran ou conservez la vidéo dans une fenêtre flottante Picture-in-Picture lorsqu'elle est disponible.
-- **Personnalisez-le **: choisissez parmi 10 thèmes, du Better Minimal compact aux commandes plus grandes du Better XG. Définissez le moment où la barre se cache et activez les raccourcis clavier si vous le souhaitez.
+- **Personnalisez-le **: choisissez parmi 20 thèmes, du Better Minimal compact aux commandes plus grandes du Better XG. Définissez le moment où la barre se cache et activez les raccourcis clavier si vous le souhaitez.
 - **Sauvegarde vidéo en option **: téléchargez des fichiers vidéo compatibles ou enregistrez un court clip localement lorsque cela est pris en charge. Enregistrez uniquement le contenu que vous êtes autorisé à copier.
 
 ## Thèmes

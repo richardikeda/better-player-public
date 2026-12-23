@@ -13,7 +13,7 @@ Ajusta la velocitat i el volum dels vídeos d’Instagram, repeteix fragments i 
 - **Reproducció i so**: posa en pausa, canvia la velocitat, ajusta el volum, arrossega la línia de temps o salta 5 segons enrere o endavant.
 - **Reprodueix el que importa**: fes un bucle d'un vídeo sencer o marca A i B per repetir només aquest segment.
 - **Més maneres de veure-ho**: canvieu a pantalla completa o manteniu el vídeo en una finestra flotant d'Imatge en imatge quan estigui disponible.
-- **Fes-lo teu**: tria entre 10 temes, des del compacte Better Minimal fins als controls més grans del Better XG. Estableix quan s'amaga la barra i activa les tecles de drecera si vols.
+- **Fes-lo teu**: tria entre 20 temes, des del compacte Better Minimal fins als controls més grans del Better XG. Estableix quan s'amaga la barra i activa les tecles de drecera si vols.
 - **Desa de vídeo opcional**: descarregueu fitxers de vídeo compatibles o enregistreu un clip breu localment quan sigui compatible. Desa només el contingut que tinguis permís per copiar.
 
 ## Temes

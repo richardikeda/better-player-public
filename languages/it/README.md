@@ -13,7 +13,7 @@ Regola la velocità e il volume dei video di Instagram, ripeti i passaggi e scar
 - **Riproduzione e suono**: metti in pausa, cambia la velocità, regola il volume, trascina la timeline o salta indietro o avanti di 5 secondi.
 - **Riproduci ciò che conta**: riproduci in loop un intero video o seleziona A e B per ripetere solo quel segmento.
 - **Altri modi per guardare**: passa alla modalità a schermo intero o mantieni il video in una finestra Picture-in-Picture mobile quando disponibile.
-- **Personalizzalo**: scegli tra 10 temi, dal compatto Better Minimal ai controlli più grandi di Better XG. Imposta quando nascondere la barra e attiva le scorciatoie da tastiera, se lo desideri.
+- **Personalizzalo**: scegli tra 20 temi, dal compatto Better Minimal ai controlli più grandi di Better XG. Imposta quando nascondere la barra e attiva le scorciatoie da tastiera, se lo desideri.
 - **Salvataggio video opzionale**: scarica file video compatibili o registra un breve clip localmente quando supportato. Salva solo i contenuti che sei autorizzato a copiare.
 
 ## Temi

@@ -13,7 +13,7 @@ Ayusin ang bilis at lakas ng tunog ng mga video sa Instagram, ulitin ang mga bah
 - **Pag-playback at tunog**: i-pause, baguhin ang bilis, ayusin ang volume, i-drag ang timeline, o tumalon nang 5 segundo pabalik o pasulong.
 - **I-replay kung ano ang mahalaga**: i-loop ang isang buong video o markahan ang A at B para ulitin ang segment na iyon.
 - **Higit pang paraan para manood**: lumipat sa fullscreen o panatilihin ang video sa isang lumulutang na Picture-in-Picture window kapag available.
-- **Gawin itong sa iyo**: pumili mula sa 10 tema, mula sa compact na Better Minimal hanggang sa mas malalaking kontrol ng Better XG. Itakda kung kailan nagtatago ang bar at i-on ang mga keyboard shortcut kung gusto mo.
+- **Gawin itong sa iyo**: pumili mula sa 20 tema, mula sa compact na Better Minimal hanggang sa mas malalaking kontrol ng Better XG. Itakda kung kailan nagtatago ang bar at i-on ang mga keyboard shortcut kung gusto mo.
 - **Opsyonal na pag-save ng video**: mag-download ng mga katugmang video file o magrekord ng maikling clip nang lokal kapag sinusuportahan. I-save lamang ang nilalaman na mayroon kang pahintulot na kopyahin.
 
 ## Mga tema

@@ -11,7 +11,7 @@ Ajuste a velocidade e o volume dos vídeos do Instagram, repita trechos e baixe 
 ## Recursos
 
 - **Reprodução**. Controle velocidade, volume, posição e repetição A–B. Use tela cheia ou PiP quando disponível.
-- **Personalização**. Escolha entre 10 temas e configure o tempo de exibição dos controles.
+- **Personalização**. Escolha entre 20 temas e configure o tempo de exibição dos controles.
 - **Salvamento opcional**. Baixe vídeos compatíveis ou grave trechos localmente, quando o navegador permitir.
 
 ## Temas

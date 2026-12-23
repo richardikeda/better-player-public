@@ -13,7 +13,7 @@ Prilagodite hitrost in glasnost videov na Instagramu, ponavljajte odseke in pren
 - **Predvajanje in zvok**: začasno ustavite, spremenite hitrost, prilagodite glasnost, povlecite časovnico ali skočite 5 sekund nazaj ali naprej.
 - **Ponovno predvajajte, kar je pomembno**: ponovite celoten videoposnetek ali označite A in B, da ponovite samo ta segment.
 - **Več načinov gledanja**: preklopite na celozaslonski način ali obdržite video v lebdečem oknu Slika v sliki, ko je na voljo.
-- **Naj bo vaš**: izbirajte med 10 temami, od kompaktnega Better Minimal do večjih kontrolnikov Better XG. Nastavite, kdaj se vrstica skrije, in po želji vklopite bližnjice na tipkovnici.
+- **Naj bo vaš**: izbirajte med 20 temami, od kompaktnega Better Minimal do večjih kontrolnikov Better XG. Nastavite, kdaj se vrstica skrije, in po želji vklopite bližnjice na tipkovnici.
 - **Izbirno shranjevanje videa**: prenesite združljive video datoteke ali posnemite kratek posnetek lokalno, če je podprto. Shranjujte samo vsebino, za katero imate dovoljenje za kopiranje.
 
 ## Teme

@@ -13,7 +13,7 @@ Pas de snelheid en het volume van Instagram-video’s aan, herhaal fragmenten en
 - **Afspelen en geluid**: pauzeren, de snelheid wijzigen, het volume aanpassen, de tijdlijn verslepen of 5 seconden achteruit of vooruit springen.
 - **Herhaal wat belangrijk is**: loop een hele video of markeer A en B om alleen dat segment te herhalen.
 - **Meer manieren om te kijken**: schakel over naar volledig scherm of houd de video in een zwevend Picture-in-Picture-venster, indien beschikbaar.
-- **Maak het helemaal van jou**: kies uit 10 thema's, van de compacte Better Minimal tot de grotere bedieningselementen van Better XG. Stel in wanneer de balk wordt verborgen en schakel desgewenst sneltoetsen in.
+- **Maak het helemaal van jou**: kies uit 20 thema's, van de compacte Better Minimal tot de grotere bedieningselementen van Better XG. Stel in wanneer de balk wordt verborgen en schakel desgewenst sneltoetsen in.
 - **Optionele video-opslag**: download compatibele videobestanden of neem lokaal een korte clip op, indien ondersteund. Sla alleen inhoud op waarvoor u toestemming heeft om deze te kopiëren.
 
 ## Thema's

@@ -13,7 +13,7 @@ Keiskite „Instagram“ vaizdo įrašų greitį ir garsumą, kartokite ištrauk
 - **Atkūrimas ir garsas**: pristabdykite, pakeiskite greitį, reguliuokite garsumą, vilkite laiko juostą arba peršokkite 5 sekundes atgal arba į priekį.
 - **Pakartokite tai, kas svarbu**: perjunkite visą vaizdo įrašą arba pažymėkite A ir B, kad kartotumėte tik tą segmentą.
 - **Daugiau būdų žiūrėti**: perjunkite į viso ekrano režimą arba laikykite vaizdo įrašą slankiajame „Vaizdas vaizde“ lange, kai įmanoma.
-- **Padarykite tai savo**: pasirinkite iš 10 temų, nuo kompaktiško Better Minimal iki didesnių Better XG valdiklių. Nustatykite, kada juosta slepiasi, ir, jei norite, įjunkite sparčiuosius klavišus.
+- **Padarykite tai savo**: pasirinkite iš 20 temų, nuo kompaktiško Better Minimal iki didesnių Better XG valdiklių. Nustatykite, kada juosta slepiasi, ir, jei norite, įjunkite sparčiuosius klavišus.
 - **Pasirenkamas vaizdo įrašų išsaugojimas**: atsisiųskite suderinamus vaizdo failus arba įrašykite trumpą klipą vietoje, kai palaikoma. Išsaugokite tik turinį, kurį turite leidimą kopijuoti.
 
 ## Temos

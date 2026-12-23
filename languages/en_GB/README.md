@@ -13,7 +13,7 @@ Adjust playback speed and volume on Instagram, loop a section and download compa
 - **Playback and sound**: pause, change the speed, adjust the volume, drag the timeline, or jump 5 seconds back or ahead.
 - **Replay what matters**: loop an entire video or mark A and B to repeat just that segment.
 - **More ways to watch**: switch to fullscreen or keep the video in a floating Picture-in-Picture window when available.
-- **Make it yours**: choose from 10 themes, from the compact Better Minimal to the larger controls of Better XG. Set when the bar hides and turn on keyboard shortcuts if you like.
+- **Make it yours**: choose from 20 themes, from the compact Better Minimal to the larger controls of Better XG. Set when the bar hides and turn on keyboard shortcuts if you like.
 - **Optional video saving**: download compatible video files or record a short clip locally when supported. Save only content you have permission to copy.
 
 ## Themes
