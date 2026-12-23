@@ -4,17 +4,18 @@
 
 **[Português (Brasil)](../../README.md) · [English](../../languages/en/README.md) · [Other Languages](../../languages/README.md)**
 
-Ajuste a velocidade e o volume dos vídeos do Instagram, repita excertos e descarregue vídeos compatíveis.
+Ajuste a velocidade e o volume dos vídeos do Instagram, repita excertos e transfira vídeos compatíveis.
 
 **[Instalar · Chrome Web Store](https://chromewebstore.google.com/detail/better-player/abapegnadkbbldnohmmbcklpicommlik)** · [Site](https://richardikeda.github.io/better-player-public/languages/pt_PT/) · [GitHub Issues](https://github.com/richardikeda/better-player-public/issues) · [Privacidade (em português)](https://richardikeda.github.io/better-player-public/#privacidade)
 
-## Recursos
+## Funcionalidades
 
-- **Reprodução e som**: pausa, altera a velocidade, ajusta o volume, arrasta a linha do tempo ou salta 5 segundos para trás ou para a frente.
-- **Repita o que interessa**: faça um loop de um vídeo inteiro ou marque A e B para repetir apenas esse segmento.
-- **Mais formas de ver**: mude para ecrã inteiro ou mantenha o vídeo numa janela flutuante Picture-in-Picture, quando disponível.
-- **Personalizar**: escolha entre 20 temas, desde o compacto Better Minimal até aos controlos maiores do Better XG. Defina quando a barra será ocultada e ative os atalhos de teclado, se desejar.
-- **Guardar vídeo opcional**: transfira ficheiros de vídeo compatíveis ou grave um clipe curto localmente quando compatível. Guarde apenas o conteúdo que tem permissão para copiar.
+- **Reprodução e som**: coloque em pausa, altere a velocidade, ajuste o volume, arraste a barra de progresso ou salte 5 segundos para trás ou para a frente.
+- **Repita o que interessa**: repita um vídeo inteiro ou marque A e B para repetir apenas esse excerto.
+- **Também nas Stories**: a barra fica no topo. Nas Stories com fotografia, pode colocar em pausa e guardar a imagem.
+- **Mais formas de ver**: mude para ecrã inteiro ou mantenha o vídeo numa janela flutuante (imagem na imagem), quando disponível.
+- **Personalize-o ao seu gosto**: escolha entre 20 temas, do compacto Better Minimal aos animados, como Sakura, Aquarium e Lo-fi Night. Utilize-os em modo claro, escuro ou automático, desative as animações se preferir, defina quando a barra se oculta e ative os atalhos de teclado.
+- **Guardar é opcional**: transfira vídeos compatíveis do feed, de carrosséis, Reels e Stories, e fotografias das Stories. Quando for possível, grave um clipe curto no seu dispositivo (experimental). Guarde apenas conteúdos que tem autorização para copiar.
 
 ## Temas
 
@@ -22,16 +23,16 @@ Ajuste a velocidade e o volume dos vídeos do Instagram, repita excertos e desca
 
 ## Onde instalar
 
-Os browsers abaixo suportam a instalação através da Chrome Web Store. O Better Player foi testado no Chrome e Edge no Windows.
+Os navegadores abaixo permitem a instalação através da Chrome Web Store. O Better Player foi testado no Chrome e no Edge em Windows.
 
 [Chrome](https://support.google.com/chrome/answer/2664769) · [ChromeOS](https://support.google.com/chromebook/answer/2588006) · [Edge](https://support.microsoft.com/en-us/edge/add-turn-off-or-remove-extensions-in-microsoft-edge) · [Brave](https://support.brave.app/hc/en-us/articles/360017909112-How-can-I-add-extensions-to-Brave) · [Vivaldi](https://help.vivaldi.com/desktop/appearance-customization/extensions/) · [Opera](https://help.opera.com/en/faq/) · [Yandex Browser](https://yandex.com/support/browser/en/personalization/extension) · [Dia](https://resources.arc.net/hc/en-us/articles/44413577819159-Arc-Sunset-Frequently-Asked-Questions)
 
-**Android.** Instalação do armazenamento de documentos Vivaldi e Yandex Browser no Android. O Better Player ainda precisa de testes nestes browsers móveis. No Vivaldi, ative o Desktop Site. [Vivaldi](https://help.vivaldi.com/android/android-tools/extensions-on-android/) · [Yandex Browser](https://yandex.com/support/browser-mobile-android-phone/en/personal-settings/extensions)
+**Android.** O Vivaldi e o Yandex Browser documentam a instalação a partir da loja no Android. O Better Player ainda tem de ser testado nestes navegadores móveis. No Vivaldi, ative a opção “Site para computador”. [Vivaldi](https://help.vivaldi.com/android/android-tools/extensions-on-android/) · [Yandex Browser](https://yandex.com/support/browser-mobile-android-phone/en/personal-settings/extensions)
 
-O Firefox e o Safari utilizam canais de distribuição separados. A edição Firefox está em testes.
+O Firefox e o Safari utilizam canais de distribuição próprios. A edição para Firefox está em testes.
 
-## Suporte
+## Apoio
 
-Após a instalação, abra o Instagram no seu browser. Clique no ícone Better Player para configurar os controlos. Ao comunicar um problema, inclua o seu navegador, versão e passos para o reproduzir.
+Depois de instalar, abra o Instagram no navegador. Clique no ícone do Better Player para configurar os controlos. Ao comunicar um problema, indique o navegador, a versão e os passos para o reproduzir.
 
 [GitHub Issues](https://github.com/richardikeda/better-player-public/issues) · [mzhe6xb4h@mozmail.com](mailto:mzhe6xb4h@mozmail.com)
